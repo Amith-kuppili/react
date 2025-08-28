@@ -1,0 +1,22 @@
+{
+
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/30-react-projects.git"
+  },
+  "name": "30-react-projects",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "test": "vite test"
+  
+},
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
